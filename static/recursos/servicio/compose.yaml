@@ -1,0 +1,11 @@
+services:
+  prevision:
+    build: .
+    image: bicituria/prevision:1.0
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      MODELO_VERSION: "1.0"
+    volumes:
+      - ./registros:/srv/registros
+    restart: unless-stopped

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Portal del taller · Órdenes de trabajo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; }
+    form { display: grid; grid-template-columns: 10rem 1fr; gap: .5rem 1rem; max-width: 34rem; }
+    button { grid-column: 2; padding: .5rem; }
+    table { border-collapse: collapse; margin-top: 1.5rem; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: .3rem .5rem; text-align: left; }
+    #aviso { min-height: 1.5rem; color: #166534; }
+  </style>
+</head>
+<body>
+  <h1>Portal del taller</h1>
+  <p>Página de práctica: simula la aplicación antigua de un taller, sin API, en la que hay que dar de alta las órdenes a mano.</p>
+  <form id="orden">
+    <label for="bici">Bici</label><input id="bici" name="bici" required pattern="B\d{4}">
+    <label for="averia">Avería</label>
+    <select id="averia" name="averia" required>
+      <option value="">Elige…</option><option>anclaje</option><option>cadena</option><option>frenos</option>
+      <option>luces</option><option>rueda</option><option>sillín</option>
+    </select>
+    <label for="prioridad">Prioridad</label>
+    <select id="prioridad" name="prioridad"><option>normal</option><option>urgente</option></select>
+    <label for="descripcion">Descripción</label><textarea id="descripcion" name="descripcion" rows="2"></textarea>
+    <button>Crear orden</button>
+  </form>
+  <p id="aviso" role="status"></p>
+  <table>
+    <caption>Órdenes de trabajo</caption>
+    <thead><tr><th>N.º</th><th>Bici</th><th>Avería</th><th>Prioridad</th><th>Descripción</th></tr></thead>
+    <tbody id="lista"></tbody>
+  </table>
+  <script>
+    const clave = "ordenes-taller";
+    const ordenes = JSON.parse(localStorage.getItem(clave) || "[]");
+    const lista = document.getElementById("lista");
+    function pintar() {
+      lista.replaceChildren(...ordenes.map((o, i) => {
+        const tr = document.createElement("tr");
+        for (const v of [i + 1, o.bici, o.averia, o.prioridad, o.descripcion]) {
+          const td = document.createElement("td"); td.textContent = v; tr.append(td);
+        }
+        return tr;
+      }));
+    }
+    document.getElementById("orden").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const o = Object.fromEntries(new FormData(e.target));
+      ordenes.push(o); localStorage.setItem(clave, JSON.stringify(ordenes));
+      document.getElementById("aviso").textContent = `Orden ${ordenes.length} creada para ${o.bici}`;
+      e.target.reset(); pintar();
+    });
+    pintar();
+  </script>
+</body>
+</html>

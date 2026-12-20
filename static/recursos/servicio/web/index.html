@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Previsión de demanda · BiciTuria</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
+    form { display: grid; grid-template-columns: 1fr 8rem; gap: .5rem 1rem; align-items: center; }
+    button { grid-column: 1 / -1; padding: .6rem; font-size: 1rem; }
+    output { display: block; margin-top: 1.5rem; font-size: 1.4rem; }
+    .error { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <h1>Previsión de demanda</h1>
+  <p>Viajes previstos en una hora según el día, el tiempo y los viajes recientes.</p>
+  <form id="f">
+    <label for="hora">Hora (0-23)</label><input id="hora" type="number" min="0" max="23" value="8" required>
+    <label for="dia">Día de la semana</label>
+    <select id="dia">
+      <option value="0">Lunes</option><option value="1" selected>Martes</option><option value="2">Miércoles</option>
+      <option value="3">Jueves</option><option value="4">Viernes</option><option value="5">Sábado</option><option value="6">Domingo</option>
+    </select>
+    <label for="temp">Temperatura (°C)</label><input id="temp" type="number" step="0.1" value="15" required>
+    <label for="lag1">Viajes hace 1 hora</label><input id="lag1" type="number" min="0" value="12" required>
+    <label for="lag24">Viajes ayer a esta hora</label><input id="lag24" type="number" min="0" value="20" required>
+    <label for="lag168">Viajes hace una semana</label><input id="lag168" type="number" min="0" value="22" required>
+    <button>Calcular</button>
+  </form>
+  <output id="resultado" aria-live="polite"></output>
+  <script>
+    const campos = ["hora", "dia", "temp", "lag1", "lag24", "lag168"];
+    const salida = document.getElementById("resultado");
+    document.getElementById("f").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const cuerpo = Object.fromEntries(campos.map(c => [c, Number(document.getElementById(c).value)]));
+      salida.className = ""; salida.textContent = "Calculando…";
+      try {
+        const r = await fetch("/prediccion", {
+          method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(cuerpo)});
+        const datos = await r.json();
+        if (!r.ok) throw new Error(datos.detail?.[0]?.msg ?? r.statusText);
+        salida.textContent = `${datos.viajes.toLocaleString("es")} viajes previstos (modelo ${datos.modelo})`;
+      } catch (err) {
+        salida.className = "error";
+        salida.textContent = "No se pudo calcular: " + err.message;   // textContent: nunca HTML recibido
+      }
+    });
+  </script>
+</body>
+</html>

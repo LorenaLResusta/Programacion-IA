@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+                  id="def_incidencias" targetNamespace="https://bicituria.example/bpmn">
+  <bpmn:process id="gestion_incidencia" name="Gestión de una incidencia" isExecutable="true">
+    <bpmn:startEvent id="inicio" name="Llega una incidencia">
+      <bpmn:outgoing>f1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:scriptTask id="clasificar" name="Clasificar automáticamente">
+      <bpmn:incoming>f1</bpmn:incoming>
+      <bpmn:outgoing>f2</bpmn:outgoing>
+      <bpmn:script>categoria = clasificar(texto)
+urgente = "urgente" in texto.lower() or categoria == "frenos"</bpmn:script>
+    </bpmn:scriptTask>
+    <bpmn:exclusiveGateway id="hay_categoria" name="¿Clasificada?">
+      <bpmn:incoming>f2</bpmn:incoming>
+      <bpmn:outgoing>f3</bpmn:outgoing>
+      <bpmn:outgoing>f4</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="revisar" name="Clasificar a mano">
+      <bpmn:incoming>f4</bpmn:incoming>
+      <bpmn:outgoing>f5</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="unir" name="">
+      <bpmn:incoming>f3</bpmn:incoming>
+      <bpmn:incoming>f5</bpmn:incoming>
+      <bpmn:outgoing>f6</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="es_urgente" name="¿Urgente?">
+      <bpmn:incoming>f6</bpmn:incoming>
+      <bpmn:outgoing>f7</bpmn:outgoing>
+      <bpmn:outgoing>f8</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:scriptTask id="bloquear" name="Bloquear la bici">
+      <bpmn:incoming>f7</bpmn:incoming>
+      <bpmn:outgoing>f9</bpmn:outgoing>
+      <bpmn:script>bloqueada = True</bpmn:script>
+    </bpmn:scriptTask>
+    <bpmn:exclusiveGateway id="unir2" name="">
+      <bpmn:incoming>f8</bpmn:incoming>
+      <bpmn:incoming>f9</bpmn:incoming>
+      <bpmn:outgoing>f10</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:scriptTask id="asignar" name="Asignar equipo">
+      <bpmn:incoming>f10</bpmn:incoming>
+      <bpmn:outgoing>f11</bpmn:outgoing>
+      <bpmn:script>equipo = "estaciones" if categoria == "anclaje" else "taller"</bpmn:script>
+    </bpmn:scriptTask>
+    <bpmn:endEvent id="fin" name="Orden creada">
+      <bpmn:incoming>f11</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="f1" sourceRef="inicio" targetRef="clasificar"/>
+    <bpmn:sequenceFlow id="f2" sourceRef="clasificar" targetRef="hay_categoria"/>
+    <bpmn:sequenceFlow id="f3" name="sí" sourceRef="hay_categoria" targetRef="unir">
+      <bpmn:conditionExpression>categoria is not None</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="f4" name="no" sourceRef="hay_categoria" targetRef="revisar">
+      <bpmn:conditionExpression>categoria is None</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="f5" sourceRef="revisar" targetRef="unir"/>
+    <bpmn:sequenceFlow id="f6" sourceRef="unir" targetRef="es_urgente"/>
+    <bpmn:sequenceFlow id="f7" name="sí" sourceRef="es_urgente" targetRef="bloquear">
+      <bpmn:conditionExpression>urgente</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="f8" name="no" sourceRef="es_urgente" targetRef="unir2">
+      <bpmn:conditionExpression>not urgente</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="f9" sourceRef="bloquear" targetRef="unir2"/>
+    <bpmn:sequenceFlow id="f10" sourceRef="unir2" targetRef="asignar"/>
+    <bpmn:sequenceFlow id="f11" sourceRef="asignar" targetRef="fin"/>
+  </bpmn:process>
+</bpmn:definitions>

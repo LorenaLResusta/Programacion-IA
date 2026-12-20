@@ -1,0 +1,69 @@
+# Sitio Hugo de los apuntes de Programación de inteligencia artificial (5073) · Curso de especialización
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Programacion-IA/"
+locale = "es-es"
+title = "Programación de inteligencia artificial · Curso de especialización"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 5073 Programación de inteligencia artificial · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "Keras · Guías de desarrollo"
+    url = "https://keras.io/guides/"
+    weight = 10
+  [[menu.after]]
+    name = "TensorFlow · Tutoriales"
+    url = "https://www.tensorflow.org/tutorials?hl=es-419"
+    weight = 20
+  [[menu.after]]
+    name = "KNIME · Documentación"
+    url = "https://docs.knime.com/"
+    weight = 30
+  [[menu.after]]
+    name = "FastAPI · Tutorial"
+    url = "https://fastapi.tiangolo.com/es/tutorial/"
+    weight = 40
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]

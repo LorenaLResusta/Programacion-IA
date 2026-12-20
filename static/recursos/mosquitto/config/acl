@@ -1,0 +1,6 @@
+# Los sensores solo pueden publicar lecturas; el recolector solo puede leerlas
+user sensores
+topic write bicituria/estacion/+/ocupacion
+
+user recolector
+topic read bicituria/estacion/+/ocupacion

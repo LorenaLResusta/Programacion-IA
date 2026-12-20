@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Previsión de BiciTuria</title></head>
+<body>
+  <h1>Viajes previstos para la próxima hora</h1>
+  <label>Hora <input id="hora" type="number" value="8" min="0" max="23"></label>
+  <label>Viajes hace 1 h <input id="lag1" type="number" value="12"></label>
+  <button id="prever">Prever</button>
+  <p id="resultado"></p>
+  <script src="ort.min.js"></script>
+  <script>
+    const sesion = ort.InferenceSession.create("demanda.onnx");
+    document.getElementById("prever").addEventListener("click", async () => {
+      const hora = Number(document.getElementById("hora").value);
+      const lag1 = Number(document.getElementById("lag1").value);
+      const fila = Float32Array.from([hora, 1, 15.0, lag1, 20, 22]);
+      const s = await sesion;
+      const salida = await s.run({ X: new ort.Tensor("float32", fila, [1, 6]) });
+      const y = salida[s.outputNames[0]].data[0];
+      document.getElementById("resultado").textContent = `${y.toFixed(1)} viajes`;
+    });
+  </script>
+</body>
+</html>

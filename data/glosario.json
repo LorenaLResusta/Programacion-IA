@@ -1,0 +1,212 @@
+{
+ "programa": {
+  "t": "Programa informático",
+  "d": "Conjunto de instrucciones que un ordenador ejecuta para resolver una tarea. Tiene una entrada, un proceso y una salida, y se desarrolla en etapas: análisis, diseño, codificación, pruebas y despliegue.",
+  "s": "1.1"
+ },
+ "compilado": {
+  "t": "Lenguaje compilado e interpretado",
+  "d": "En un lenguaje compilado (Java, C) el código se traduce antes a código máquina o intermedio; en uno interpretado (Python, R) se ejecuta línea a línea. Muchos lenguajes actuales combinan las dos cosas.",
+  "s": "1.1"
+ },
+ "paradigma": {
+  "t": "Paradigma de programación",
+  "d": "Forma de organizar un programa: imperativo, orientado a objetos, funcional, declarativo. Python, Java y JavaScript admiten varios.",
+  "s": "1.2"
+ },
+ "tipado": {
+  "t": "Tipado estático y dinámico",
+  "d": "En el tipado estático (Java) el tipo de cada variable se comprueba antes de ejecutar; en el dinámico (Python, JavaScript), al ejecutar. El estático detecta antes los errores; el dinámico es más flexible.",
+  "s": "1.2"
+ },
+ "biblioteca": {
+  "t": "Biblioteca",
+  "d": "Conjunto de código reutilizable que resuelve un tipo de problema, como scikit-learn para el aprendizaje automático o pandas para tablas. El ecosistema de bibliotecas decide en gran parte qué lenguaje se usa para IA.",
+  "s": "1.4"
+ },
+ "entorno_virtual": {
+  "t": "Entorno virtual",
+  "d": "Carpeta aislada con su propio intérprete y sus propias bibliotecas, para que cada proyecto tenga las versiones que necesita sin interferir con los demás.",
+  "s": "1.4"
+ },
+ "jvm": {
+  "t": "Máquina virtual de Java (JVM)",
+  "d": "Programa que ejecuta el código intermedio (bytecode) de Java y otros lenguajes y lo optimiza mientras se ejecuta (compilación JIT).",
+  "s": "1.6"
+ },
+ "nodejs": {
+  "t": "Node.js",
+  "d": "Entorno que ejecuta JavaScript fuera del navegador, en servidores y en la terminal, con un modelo de entrada y salida asíncrono.",
+  "s": "1.7"
+ },
+ "marcado": {
+  "t": "Lenguaje de marcado",
+  "d": "Lenguaje que añade a un texto etiquetas que describen su estructura o su significado, como HTML o XML.",
+  "s": "2.1"
+ },
+ "xml": {
+  "t": "XML",
+  "d": "Lenguaje de marcado extensible para representar datos estructurados con elementos y atributos definidos por quien lo usa. Se valida con esquemas (XSD) y se consulta con XPath.",
+  "s": "2.3"
+ },
+ "json": {
+  "t": "JSON",
+  "d": "Formato de texto para datos con objetos (pares clave-valor), listas, cadenas, números, booleanos y null. Es el formato habitual de las API web.",
+  "s": "2.5"
+ },
+ "json_schema": {
+  "t": "JSON Schema",
+  "d": "Lenguaje para describir la estructura que debe tener un documento JSON (campos, tipos, valores permitidos) y validarlo automáticamente.",
+  "s": "2.5"
+ },
+ "yaml": {
+  "t": "YAML",
+  "d": "Formato de datos pensado para ser leído por personas, basado en la sangría. Muy usado en ficheros de configuración.",
+  "s": "2.6"
+ },
+ "api": {
+  "t": "API REST",
+  "d": "Interfaz que permite a un programa usar los servicios de otro enviando peticiones HTTP (GET, POST…) a direcciones (endpoints) y recibiendo respuestas, normalmente en JSON.",
+  "s": "3.5"
+ },
+ "sdk": {
+  "t": "SDK",
+  "d": "Kit de desarrollo: bibliotecas y herramientas que ofrece un proveedor para usar sus servicios desde un lenguaje concreto sin construir las peticiones a mano.",
+  "s": "3.5"
+ },
+ "plataforma_ia": {
+  "t": "Plataforma de IA",
+  "d": "Conjunto de servicios, bibliotecas y herramientas para crear, entrenar, desplegar o consumir modelos de IA, como los servicios de IA de AWS, Azure o Google Cloud.",
+  "s": "3.1"
+ },
+ "asistente_voz": {
+  "t": "Asistente de voz",
+  "d": "Aplicación que entiende órdenes habladas y responde o actúa, como Alexa, Google Assistant, Bixby o Cortana. Combina reconocimiento de voz, comprensión del lenguaje y síntesis de voz.",
+  "s": "3.3"
+ },
+ "intencion": {
+  "t": "Intención y entidad",
+  "d": "En los asistentes conversacionales, la intención es lo que quiere el usuario (reservar una bici) y las entidades son los datos concretos de la petición (la estación, la hora).",
+  "s": "3.3"
+ },
+ "modelo_local": {
+  "t": "Modelo local",
+  "d": "Modelo de IA que se ejecuta en el propio equipo o servidor en lugar de en un servicio externo. Evita enviar datos fuera, a cambio de necesitar más recursos.",
+  "s": "3.4"
+ },
+ "nodo_flujo": {
+  "t": "Nodo y flujo de trabajo",
+  "d": "En los entornos de modelado visual, cada nodo hace una operación (leer, filtrar, entrenar, evaluar) y se conectan formando un flujo que se puede ejecutar y repetir.",
+  "s": "4.2"
+ },
+ "automl": {
+  "t": "AutoML",
+  "d": "Herramientas que prueban automáticamente modelos, variables e hiperparámetros para encontrar una buena solución con poca intervención.",
+  "s": "4.7"
+ },
+ "tensorflow": {
+  "t": "TensorFlow",
+  "d": "Biblioteca de código abierto de Google para cálculo numérico y aprendizaje profundo, con herramientas para entrenar y desplegar en servidores, móviles y navegadores.",
+  "s": "5.1"
+ },
+ "keras": {
+  "t": "Keras",
+  "d": "Interfaz de alto nivel para construir y entrenar redes neuronales con capas predefinidas. Keras 3 funciona sobre TensorFlow, JAX o PyTorch.",
+  "s": "5.1"
+ },
+ "capa": {
+  "t": "Capa predefinida",
+  "d": "Bloque de una red neuronal listo para usar, como Dense, Conv2D, Dropout o Normalization, que se configura con unos pocos parámetros.",
+  "s": "5.2"
+ },
+ "callback": {
+  "t": "Retrollamada (callback)",
+  "d": "Función que Keras llama durante el entrenamiento, por ejemplo al final de cada época, para parar a tiempo, guardar el mejor modelo o registrar métricas.",
+  "s": "5.6"
+ },
+ "transfer": {
+  "t": "Aprendizaje por transferencia",
+  "d": "Reutilizar un modelo entrenado con muchos datos para otra tarea parecida, entrenando solo las últimas capas (ajuste fino). Necesita muchos menos datos.",
+  "s": "5.7"
+ },
+ "onnx": {
+  "t": "ONNX",
+  "d": "Formato abierto para guardar modelos de aprendizaje automático de forma que se puedan ejecutar con distintos entornos y lenguajes.",
+  "s": "2.7"
+ },
+ "fastapi": {
+  "t": "FastAPI",
+  "d": "Biblioteca de Python para crear API web rápidas, con validación de datos y documentación automática a partir de las anotaciones de tipos.",
+  "s": "6.2"
+ },
+ "contenedor": {
+  "t": "Contenedor",
+  "d": "Paquete con una aplicación y todo lo que necesita para ejecutarse (bibliotecas, configuración) que funciona igual en cualquier máquina con Docker.",
+  "s": "6.5"
+ },
+ "asistente_codigo": {
+  "t": "Asistente de generación de código",
+  "d": "Herramienta de IA que propone o escribe código a partir de una descripción o del contexto, como GitHub Copilot. Acelera el trabajo, pero lo que genera hay que revisarlo y probarlo.",
+  "s": "6.8"
+ },
+ "convergencia": {
+  "t": "Convergencia tecnológica",
+  "d": "Unión de tecnologías que antes iban por separado (voz, datos, imagen, sensores, nube) en sistemas y servicios integrados.",
+  "s": "7.1"
+ },
+ "iot": {
+  "t": "Internet de las cosas (IoT)",
+  "d": "Red de objetos con sensores y conexión (anclajes, bicis, contadores) que envían datos y reciben órdenes a través de internet.",
+  "s": "7.3"
+ },
+ "mqtt": {
+  "t": "MQTT",
+  "d": "Protocolo de mensajería ligero para IoT basado en publicar y suscribirse a temas a través de un intermediario (broker).",
+  "s": "7.3"
+ },
+ "nube": {
+  "t": "Computación en la nube",
+  "d": "Uso de servidores, almacenamiento y servicios de un proveedor a través de internet, pagando por uso. Se ofrece como infraestructura (IaaS), plataforma (PaaS) o software (SaaS).",
+  "s": "7.4"
+ },
+ "blockchain": {
+  "t": "Cadena de bloques (blockchain)",
+  "d": "Registro distribuido en el que los datos se agrupan en bloques encadenados mediante huellas criptográficas, de modo que no se pueden modificar sin que se note.",
+  "s": "7.5"
+ },
+ "hash": {
+  "t": "Función hash",
+  "d": "Función que convierte cualquier dato en una huella de tamaño fijo. Un cambio mínimo en el dato cambia por completo la huella, y no se puede volver atrás.",
+  "s": "7.5"
+ },
+ "gemelo_digital": {
+  "t": "Gemelo digital",
+  "d": "Réplica virtual de un sistema real (una estación, una flota) que se actualiza con sus datos y permite simular y probar decisiones.",
+  "s": "7.6"
+ },
+ "industria40": {
+  "t": "Industria 4.0",
+  "d": "Integración de sensores, conectividad, datos e IA en los procesos industriales para hacerlos más flexibles, eficientes y automatizados.",
+  "s": "8.4"
+ },
+ "rpa": {
+  "t": "RPA (automatización robótica de procesos)",
+  "d": "Programas que imitan lo que hace una persona delante de una pantalla para automatizar tareas repetitivas sin cambiar las aplicaciones.",
+  "s": "8.6"
+ },
+ "bpm": {
+  "t": "BPM (gestión de procesos de negocio)",
+  "d": "Disciplina y herramientas para modelar, automatizar y mejorar los procesos de una organización, normalmente con la notación BPMN.",
+  "s": "8.5"
+ },
+ "modelo_negocio": {
+  "t": "Modelo de negocio",
+  "d": "Cómo una empresa crea, entrega y captura valor: a quién sirve, qué ofrece, cómo cobra y con qué recursos.",
+  "s": "8.2"
+ },
+ "mantenimiento_predictivo": {
+  "t": "Mantenimiento predictivo",
+  "d": "Reparar un equipo antes de que falle, a partir de la predicción de un modelo con sus datos de uso y sensores.",
+  "s": "8.7"
+ }
+}

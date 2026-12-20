@@ -1,0 +1,20 @@
+{
+  "invocacion": "bici turia",
+  "intenciones": [
+    {"nombre": "BicisLibres",
+     "ejemplos": ["cuántas bicis hay en {estacion}", "quedan bicis en {estacion}", "hay bicicletas en {estacion}",
+                  "bicis disponibles en {estacion}", "puedo coger una bici en {estacion}", "dime las bicis de {estacion}"]},
+    {"nombre": "AnclajesLibres",
+     "ejemplos": ["hay sitio para dejar la bici en {estacion}", "anclajes libres en {estacion}", "puedo aparcar en {estacion}",
+                  "quedan huecos en {estacion}", "dónde dejo la bici en {estacion}", "está llena {estacion}"]},
+    {"nombre": "Prevision",
+     "ejemplos": ["cuántos viajes habrá a las {hora}", "previsión para las {hora}", "habrá mucha gente a las {hora}",
+                  "qué demanda esperas a las {hora}", "cómo irá el servicio a las {hora}"]},
+    {"nombre": "Ayuda",
+     "ejemplos": ["ayuda", "qué puedes hacer", "cómo funciona esto", "qué te puedo preguntar", "no sé qué decir"]},
+    {"nombre": "Despedida",
+     "ejemplos": ["adiós", "gracias, nada más", "hasta luego", "ya está", "salir"]}
+  ],
+  "huecos": {"estacion": "ESTACION", "hora": "NUMERO"},
+  "tipos": {"ESTACION": "catalogo"}
+}

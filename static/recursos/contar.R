@@ -1,0 +1,5 @@
+t <- Sys.time()
+v <- read.csv("datos/viajes.csv")
+horas <- table(as.integer(substr(v$inicio, 12, 13)))
+print(as.vector(horas))
+print(round(as.numeric(difftime(Sys.time(), t, units = "secs")) * 1000))

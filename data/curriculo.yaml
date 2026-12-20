@@ -1,0 +1,36 @@
+# Resultados de Aprendizaje (RA) y Criterios de Evaluación (CE)
+# Módulo 5073 · Programación de inteligencia artificial · 12 ECTS · 210 horas
+# Texto literal del Real Decreto 279/2021, de 20 de abril (BOE-A-2021-7686), con el currículo de la Comunitat Valenciana (Decreto 95/2026) (BOE-A-2021-7686).
+# https://www.boe.es/buscar/act.php?id=BOE-A-2021-7686
+RA1:
+  titulo: "Caracteriza lenguajes de programación valorando su idoneidad en el desarrollo de Inteligencia Artificial."
+  ce:
+    a: "Se ha identificado la estructura de un programa informático."
+    b: "Se han valorado características en los lenguajes de programación adecuadas al tipo de aplicaciones a implementar."
+    c: "Se ha determinado el lenguaje de programación más apropiado para el desarrollo de la aplicación."
+    d: "Se han valorado características de los lenguajes de programación para el desarrollo de Inteligencia Artificial."
+    e: "Se ha determinado el lenguaje de programación más apropiado para el desarrollo de la aplicación de Inteligencia Artificial."
+    f: "Se han caracterizado lenguajes de marcado destacando la información que contienen sus etiquetas."
+RA2:
+  titulo: "Desarrolla aplicaciones de Inteligencia artificial utilizando entornos de modelado."
+  ce:
+    a: "Se han evaluado plataformas de Inteligencia Artificial."
+    b: "Se han caracterizado entornos de modelo de aplicaciones de Inteligencia Artificial."
+    c: "Se ha definido el modelo que se quiere implementar según el problema planteado."
+    d: "Se ha implementado la aplicación de Inteligencia Artificial."
+    e: "Se han evaluado los resultados obtenidos."
+RA3:
+  titulo: "Evalúa las mejoras en los negocios integrando convergencia tecnológica."
+  ce:
+    a: "Se han identificado las ventajas que ofrece unificar procesos, servicios, herramientas, métodos y sectores."
+    b: "Se han identificado sistemas que facilitan la conexión tecnológica."
+    c: "Se han evaluado las características de dichos sistemas."
+    d: "Se ha evaluado como la convergencia tecnológica aporta seguridad en los negocios."
+    e: "Se ha evaluado la mejora en la capacidad de toma de decisiones estratégicas en un negocio conectado."
+RA4:
+  titulo: "Evalúa modelos de automatización industrial y de negocio relacionándolos con los resultados esperados por las empresas."
+  ce:
+    a: "Se han identificado las nuevas estrategias corporativas y modelos de negocio en las empresas."
+    b: "Se ha definido la relación entre empresas y clientes y su efecto en la forma en que las empresas organizan y gestionan sus activos y recursos."
+    c: "Se han evaluado modelos de automatización para los nuevos requerimientos industriales y de negocio."
+    d: "Se ha evaluado la conveniencia de cada modelo para conseguir los resultados esperados por las empresas."

@@ -1,0 +1,132 @@
+{
+ "paginas": {
+  "ud01-lenguajes/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Python se llama así por un programa de humor",
+    "texto": "Guido van Rossum empezó a escribir Python en las navidades de 1989 y publicó la primera versión en 1991. El nombre no viene de la serpiente, sino de Monty Python's Flying Circus, la serie de humor británica de la que era aficionado. Por eso en la documentación oficial abundan las referencias a sus sketches.",
+    "fuente": "Wikipedia · Python",
+    "url": "https://es.wikipedia.org/wiki/Python"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El lenguaje que se inventó para la IA",
+    "texto": "John McCarthy, el mismo que acuñó la expresión «inteligencia artificial», creó Lisp en 1958 en el MIT pensando en la IA simbólica: listas, recursividad y programas que se manipulan a sí mismos. Durante décadas fue el lenguaje de la IA y aportó ideas como la recolección automática de basura que hoy usan Python, Java y JavaScript.",
+    "fuente": "Wikipedia · Lisp",
+    "url": "https://es.wikipedia.org/wiki/Lisp"
+   }
+  ],
+  "ud02-marcado/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "JSON no se inventó: se descubrió",
+    "texto": "Douglas Crockford popularizó JSON a principios de los años 2000 y suele decir que no lo inventó, sino que lo descubrió: es la forma de escribir objetos que JavaScript ya tenía. Se estandarizó como ECMA-404 en 2013 y hoy es el formato de casi todas las API web.",
+    "fuente": "Wikipedia · JSON",
+    "url": "https://es.wikipedia.org/wiki/JSON"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El problema de Noruega",
+    "texto": "En la versión 1.1 de YAML, valores como `yes`, `no`, `on` u `off` se interpretan como verdadero o falso. Una lista de códigos de país con `NO` (Noruega) se convertía en `false` sin avisar. YAML 1.2 lo corrigió, pero muchas bibliotecas siguen el comportamiento antiguo, así que conviene poner comillas a los textos dudosos.",
+    "fuente": "Wikipedia · YAML",
+    "url": "https://en.wikipedia.org/wiki/YAML"
+   }
+  ],
+  "ud03-plataformas/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Watson ganó un concurso de la tele",
+    "texto": "En febrero de 2011 el sistema Watson de IBM ganó a los dos mejores campeones de la historia del concurso estadounidense Jeopardy!, en el que hay que responder preguntas de cultura general formuladas con juegos de palabras. Después IBM convirtió Watson en una plataforma de servicios de IA en la nube para empresas.",
+    "fuente": "Wikipedia · Watson",
+    "url": "https://es.wikipedia.org/wiki/Watson_(inteligencia_artificial)"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El asistente que envió una conversación privada",
+    "texto": "En mayo de 2018 una familia de Portland (Estados Unidos) descubrió que su altavoz con Alexa había grabado una conversación privada y la había enviado a un contacto de la agenda. Amazon explicó que el aparato había interpretado mal varias palabras como órdenes. El caso muestra los riesgos de privacidad de los asistentes que siempre escuchan.",
+    "fuente": "Wikipedia · Amazon Alexa",
+    "url": "https://en.wikipedia.org/wiki/Amazon_Alexa"
+   }
+  ],
+  "ud04-modelado-visual/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "KNIME nació en una universidad alemana",
+    "texto": "KNIME empezó a desarrollarse en 2004 en la Universidad de Constanza (Alemania) para analizar datos farmacéuticos, y se publicó como software libre en 2006. Hoy tiene miles de nodos para leer, transformar, modelar y visualizar datos sin programar, y una comunidad que comparte flujos de trabajo.",
+    "fuente": "Wikipedia · KNIME",
+    "url": "https://en.wikipedia.org/wiki/KNIME"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un programa de estadística de 1968 vendido por más de mil millones",
+    "texto": "SPSS nació en 1968 en la Universidad de Stanford como paquete de estadística para ciencias sociales. Con los años añadió el modelado visual de datos y en 2009 IBM compró la empresa por unos 1 200 millones de dólares. Hoy forma parte de la oferta de analítica de IBM con SPSS Modeler.",
+    "fuente": "Wikipedia · SPSS",
+    "url": "https://en.wikipedia.org/wiki/SPSS"
+   }
+  ],
+  "ud05-redes-keras/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "TensorFlow fue antes un sistema interno de Google",
+    "texto": "Google usaba internamente un sistema llamado DistBelief para entrenar redes neuronales. En noviembre de 2015 publicó su sucesor, TensorFlow, como software libre. En pocos meses se convirtió en una de las bibliotecas de aprendizaje profundo más usadas del mundo.",
+    "fuente": "Wikipedia · TensorFlow",
+    "url": "https://es.wikipedia.org/wiki/TensorFlow"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Una interfaz que sobrevivió a sus motores",
+    "texto": "François Chollet publicó Keras en 2015 como una interfaz sencilla sobre otras bibliotecas como Theano. Cuando Theano dejó de mantenerse, Keras pasó a integrarse en TensorFlow, y desde Keras 3 (2023) vuelve a funcionar con varios motores: TensorFlow, JAX o PyTorch. El mismo código de red se ejecuta con cualquiera.",
+    "fuente": "Wikipedia · Keras",
+    "url": "https://en.wikipedia.org/wiki/Keras"
+   }
+  ],
+  "ud06-aplicacion/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Un compañero que programa",
+    "texto": "GitHub presentó Copilot en junio de 2021, un asistente que propone líneas y funciones completas mientras se programa, entrenado con código público. Desde entonces los asistentes de código se han vuelto habituales, y con ellos la necesidad de revisar lo que proponen: pueden introducir errores sutiles o fallos de seguridad.",
+    "fuente": "Wikipedia · GitHub Copilot",
+    "url": "https://en.wikipedia.org/wiki/GitHub_Copilot"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "La aerolínea responsable de lo que dijo su chatbot",
+    "texto": "En febrero de 2024 un tribunal de Columbia Británica (Canadá) obligó a Air Canada a pagar a un cliente al que su chatbot había informado mal sobre un descuento. La aerolínea alegó que el chatbot era responsable de sus actos; el tribunal respondió que la empresa responde de toda la información de su web, la dé una página o un chatbot.",
+    "fuente": "American Bar Association · Moffatt v. Air Canada",
+    "url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/"
+   }
+  ],
+  "ud07-convergencia/ud07-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Nueve páginas que crearon la cadena de bloques",
+    "texto": "En octubre de 2008 alguien con el seudónimo de Satoshi Nakamoto publicó un documento de nueve páginas que describía Bitcoin, un sistema de dinero electrónico sin banco central basado en una cadena de bloques. Su identidad sigue siendo desconocida, y la idea del registro encadenado se ha aplicado después a otros usos.",
+    "fuente": "Wikipedia · Bitcoin",
+    "url": "https://es.wikipedia.org/wiki/Bitcoin"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Cámaras domésticas que tumbaron medio internet",
+    "texto": "En octubre de 2016 la red de bots Mirai, formada por cientos de miles de cámaras y grabadores conectados con contraseñas de fábrica, lanzó un ataque de denegación de servicio contra el proveedor de DNS Dyn. Servicios como Twitter, Netflix o Spotify dejaron de funcionar durante horas en parte de Estados Unidos y Europa.",
+    "fuente": "Wikipedia · Mirai (malware)",
+    "url": "https://en.wikipedia.org/wiki/Mirai_(malware)"
+   }
+  ],
+  "ud08-automatizacion/ud08-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La cuarta revolución industrial tiene fecha de nacimiento",
+    "texto": "El término Industria 4.0 se presentó en la feria de Hannover (Alemania) en 2011, como parte de una estrategia del Gobierno alemán para digitalizar la industria. Se llama así por considerarse la cuarta revolución industrial, después de la máquina de vapor, la electricidad y la informática.",
+    "fuente": "Wikipedia · Industria 4.0",
+    "url": "https://es.wikipedia.org/wiki/Industria_4.0"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Inventó la cámara digital y quebró por no apostar por ella",
+    "texto": "Un ingeniero de Kodak, Steven Sasson, construyó la primera cámara digital en 1975. La empresa, que ganaba mucho dinero con la película fotográfica, no apostó a fondo por la nueva tecnología y en 2012 se declaró en quiebra. Es el ejemplo clásico de un modelo de negocio que no se adapta a tiempo.",
+    "fuente": "Wikipedia · Kodak",
+    "url": "https://es.wikipedia.org/wiki/Kodak"
+   }
+  ]
+ }
+}
