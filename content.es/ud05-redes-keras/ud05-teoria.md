@@ -87,6 +87,9 @@ print(modelo.evaluate(xte, yte))        # [pérdida, exactitud]
 
 Los datos importan tanto como la red: con los píxeles **sin normalizar** (de 0 a 255) y descenso de gradiente con tasa 0,1, la misma red se queda en un 11 % de exactitud, lo mismo que contestar al azar. Los gradientes se disparan y la red no aprende.
 
+> [!TIP]
+> **Mira las dos curvas.** Si la de entrenamiento baja y la de validación sube, la red está memorizando. Para ahí.
+
 {{< practicas "5.3" >}}
 
 ## 4. Capas predefinidas
@@ -285,3 +288,6 @@ El modelo de demanda ocupa 60 KB en `.keras`, 13 KB en TensorFlow Lite y 13 KB e
   answer: 1
   explain: "La conversión puede cambiar el modelo sin avisar."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-redes-keras/ud05-juego/): quiz, parejas y caza de errores.

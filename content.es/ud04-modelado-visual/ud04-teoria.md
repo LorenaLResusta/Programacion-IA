@@ -243,3 +243,6 @@ En la práctica se combinan: se explora en un entorno visual, se busca con AutoM
   answer: 1
   explain: "El código se versiona y se prueba mejor."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-modelado-visual/ud04-juego/): quiz, parejas y caza de errores.

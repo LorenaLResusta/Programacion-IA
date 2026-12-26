@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué es un modelo de suscripción?"
+  o: ["Pagar cada mes o año por usar el servicio", "Pagar una vez", "No pagar", "Pagar por publicidad"]
+  e: "El abono anual de la bici."
+  ref: "2-modelos-de-negocio"
+- q: "¿Qué es la industria 4.0?"
+  o: ["Fábricas con máquinas conectadas que comparten datos", "La cuarta fábrica", "Una marca", "Un robot"]
+  e: "Sigue al vapor, la electricidad y la electrónica."
+  ref: "4-industria-40-y-automatización-industrial"
+- q: "¿Qué dibuja BPMN?"
+  o: ["Los pasos de un proceso y quién los hace", "Planos", "Redes", "Gráficos de ventas"]
+  e: "Dibuja el proceso real, no el que debería ser."
+  ref: "5-gestión-de-procesos-de-negocio-bpm"
+- q: "El programa cambia un botón de sitio. ¿Qué le pasa al robot de software?"
+  o: ["Puede dejar de funcionar", "Nada", "Aprende solo", "Mejora"]
+  e: "Si hay API, es más estable usarla."
+  ref: "6-robots-de-software-rpa"
+- q: "¿Qué diferencia el mantenimiento preventivo del predictivo?"
+  o: ["El preventivo va por calendario y el predictivo, por datos", "Son iguales", "El predictivo es más viejo", "El preventivo espera a que se rompa"]
+  e: "Cambias la pieza cuando empieza a fallar."
+  ref: "7-mantenimiento-predictivo"
+- q: "¿Qué le das a un agente de IA?"
+  o: ["Permisos mínimos, límites y supervisión", "Todas las claves", "Tu cuenta personal", "Libertad total"]
+  e: "Empieza dejándole proponer, no ejecutar."
+  ref: "8-agentes-de-ia"
+- q: "¿Qué olvida casi siempre un cálculo del retorno?"
+  o: ["La formación y el mantenimiento", "El precio de compra", "El nombre", "La fecha"]
+  e: "El primer año no lo es todo."
+  ref: "9-retorno-de-la-inversión-conveniencia-y-riesgos"
+parejas:
+- ["ROI", "Beneficio respecto a la inversión"]
+- ["CRM", "Relación con clientes"]
+- ["ERP", "Gestión de toda la empresa"]
+- ["Pasarela exclusiva", "Se sigue un solo camino"]
+- ["MTBF", "Tiempo medio entre fallos"]
+- ["KPI", "Indicador que se vigila"]
+caza:
+  titulo: "Propuesta de automatización con tres errores"
+  lineas:
+  - ["Proceso: pasar los avisos del correo al programa del taller"]
+  - ["1. Hoy: 40 avisos al día, 3 minutos cada uno = 2 horas"]
+  - ["2. Propuesta: un robot de software que los copia"]
+  - ["3. El robot usará la cuenta personal de la encargada", "Necesita su propia cuenta, con permisos mínimos y registro."]
+  - ["4. Lo que no entienda, lo deja en una lista para una persona"]
+  - ["5. Coste: 1.500 euros el primer año"]
+  - ["6. Ahorro: 2 horas al día, así que se puede despedir a alguien", "Dos horas no son una jornada. Se aprovechan para atender mejor los casos difíciles."]
+  - ["7. Prueba de un mes con los avisos de un barrio"]
+  - ["8. Si el programa cambia, el robot se adaptará solo", "Se rompe con los cambios. Hay que prever mantenimiento."]

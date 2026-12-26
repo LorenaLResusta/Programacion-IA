@@ -1,0 +1,56 @@
+quiz:
+- q: "¿Qué hace Pydantic?"
+  o: ["Comprueba los datos de entrada según sus tipos", "Dibuja", "Entrena", "Cifra"]
+  e: "Un dato malo no llega al modelo."
+  ref: "2-el-servicio-con-fastapi-y-pydantic"
+- q: "¿Qué ruta conviene para saber si el servicio está vivo?"
+  o: ["`/salud`", "`/admin`", "`/borra`", "`/modelo.pkl`"]
+  e: "La usan el contenedor y la monitorización."
+  ref: "2-el-servicio-con-fastapi-y-pydantic"
+- q: "¿Qué separa una buena arquitectura?"
+  o: ["Interfaz, servicio y modelo", "Nada", "Los días", "Los colores"]
+  e: "Puedes cambiar el modelo sin tocar la web."
+  ref: "1-arquitectura-de-una-aplicación-de-ia"
+- q: "¿Qué registras de cada predicción?"
+  o: ["Entrada sin datos personales, salida, versión y tiempo", "La contraseña", "Nada", "El DNI"]
+  e: "Sin eso no podrás medir cómo va en la realidad."
+  ref: "6-registro-y-monitorización"
+- q: "¿Qué comprueba una prueba de comportamiento del modelo?"
+  o: ["Que con lluvia no prediga más viajes que con sol, por ejemplo", "Que compile", "Que sea azul", "Que pese poco"]
+  e: "Son cosas que deberían cumplirse siempre."
+  ref: "4-pruebas-automáticas"
+- q: "Un asistente de programación te da una función. ¿Qué haces?"
+  o: ["Leerla, probarla y entenderla", "Pegarla sin mirar", "Fiarte si compila", "Borrarla siempre"]
+  e: "La responsabilidad del código es tuya."
+  ref: "8-asistentes-de-programación"
+- q: "¿Qué indica que hay que reentrenar?"
+  o: ["El error en uso sube de forma sostenida", "Es lunes", "Hay un usuario nuevo", "El disco está lleno"]
+  e: "Un solo día malo puede ser una fiesta."
+  ref: "7-evaluar-el-modelo-en-uso"
+parejas:
+- ["FastAPI", "Crea la API"]
+- ["uvicorn", "Servidor que la ejecuta"]
+- ["422", "Los datos enviados no son válidos"]
+- ["TestClient", "Prueba la API sin arrancarla"]
+- ["Latencia", "Tiempo de respuesta"]
+- ["Deriva", "La realidad ha cambiado"]
+caza:
+  titulo: "Servicio en FastAPI con tres fallos"
+  lineas:
+  - ["app = FastAPI()"]
+  - [""]
+  - ["class Peticion(BaseModel):"]
+  - ["    estacion: str"]
+  - ["    hora: int   # de 0 a 23", "No lo comprueba: aceptaría 99. Es Field(ge=0, le=23)."]
+  - ["    lluvia: float = Field(ge=0)"]
+  - [""]
+  - ["@app.post(\"/predice\")"]
+  - ["def predice(p: Peticion):"]
+  - ["    modelo = joblib.load(\"modelo.joblib\")", "Lo carga en cada petición. Se carga una vez, al arrancar."]
+  - ["    x = [[ESTACIONES[p.estacion], p.hora, p.lluvia]]", "Una estación desconocida da un error 500. Se responde 404 con un mensaje."]
+  - ["    return {\"viajes\": round(float(modelo.predict(x)[0]), 1),"]
+  - ["            \"version\": VERSION}"]
+  - [""]
+  - ["@app.get(\"/salud\")"]
+  - ["def salud():"]
+  - ["    return {\"estado\": \"ok\"}"]

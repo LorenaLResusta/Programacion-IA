@@ -239,3 +239,6 @@ Contar los viajes por hora con un programa equivalente en cada lenguaje, leyendo
   answer: 1
   explain: "Las medidas de rendimiento dependen del tamaño del problema."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-lenguajes/ud01-juego/): quiz, parejas y caza de errores.

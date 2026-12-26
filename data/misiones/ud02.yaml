@@ -1,0 +1,51 @@
+quiz:
+- q: "¿Qué etiqueta de HTML indica el contenido principal?"
+  o: ["`<main>`", "`<div>`", "`<b>`", "`<span>`"]
+  e: "Ayuda a los lectores de pantalla."
+  ref: "2-html-semántico"
+- q: "¿Qué falta en `<edad>12<edad>`?"
+  o: ["Cerrar la etiqueta con `</edad>`", "Un atributo", "Un esquema", "Unas comillas"]
+  e: "Sin cierre, el XML no está bien formado."
+  ref: "3-xml-elementos-atributos-y-espacios-de-nombres"
+- q: "¿Qué selecciona `//estacion[@id='V01']/nombre`?"
+  o: ["El nombre de la estación V01", "Todas las estaciones", "El id", "Nada"]
+  e: "`@` señala un atributo."
+  ref: "4-xpath-y-esquemas-xsd"
+- q: "¿Qué valor no existe en JSON?"
+  o: ["`undefined`", "`null`", "`true`", "`0`"]
+  e: "JSON tampoco admite comentarios."
+  ref: "5-json-y-json-schema"
+- q: "En YAML, ¿qué marca la estructura?"
+  o: ["Los espacios de sangría", "Las llaves", "Los puntos", "Los colores"]
+  e: "Con tabuladores da error."
+  ref: "6-yaml-y-markdown"
+- q: "¿Qué comprueba un JSON Schema?"
+  o: ["Tipos, campos obligatorios y rangos", "La ortografía", "La velocidad", "El origen"]
+  e: "Muy útil para revisar lo que devuelve un modelo."
+  ref: "5-json-y-json-schema"
+- q: "¿Por qué no se usa `pickle` con ficheros de extraños?"
+  o: ["Puede ejecutar código al abrirlos", "Es lento", "Es feo", "No existe"]
+  e: "Para pesos de modelos se prefiere safetensors."
+  ref: "8-seguridad-al-leer-formatos"
+parejas:
+- ["XSD", "Reglas de un XML"]
+- ["JSONL", "Un JSON por línea"]
+- ["Markdown", "Texto con formato sencillo"]
+- ["Espacio de nombres", "Evita confundir etiquetas"]
+- ["`safe_load`", "Lee YAML sin ejecutar nada"]
+- ["Atributo", "Dato dentro de la etiqueta"]
+caza:
+  titulo: "Configuración en JSON con tres errores"
+  lineas:
+  - ["{"]
+  - ["  \"nombre\": \"predictor-demanda\","]
+  - ["  \"version\": \"1.2.0\","]
+  - ["  // umbral acordado con el equipo", "JSON no admite comentarios. Usa un campo o la documentación."]
+  - ["  \"umbral\": 0,7,", "Los decimales llevan punto: 0.7."]
+  - ["  \"estaciones\": [\"V01\", \"V02\", \"V03\"],"]
+  - ["  \"activo\": true,"]
+  - ["  \"sensores\": {"]
+  - ["    \"intervalo_s\": 60,"]
+  - ["    \"reintentos\": 3,", "Sobra la coma final: no va ningún elemento detrás."]
+  - ["  }"]
+  - ["}"]

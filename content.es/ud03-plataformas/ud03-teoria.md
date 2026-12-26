@@ -181,6 +181,9 @@ Una clave de API es como la tarjeta de crédito del proyecto: quien la tiene gas
 4. **Rotarlas** periódicamente y **revocarlas** en cuanto se sospeche una fuga. GitHub detecta claves conocidas en los *push* y las bloquea, pero no hay que confiar en ello.
 5. Nunca en el **navegador**: cualquier clave que llegue al JavaScript de una página la puede leer el usuario. El navegador llama a tu servidor y es el servidor el que llama a la API.
 
+> [!WARNING]
+> **Error típico:** borrar la clave en el siguiente commit y quedarse tranquilo. Sigue en el historial. Revócala y crea otra.
+
 {{< practicas "3.6" >}}
 
 ## 7. Datos, privacidad y responsabilidad
@@ -239,3 +242,6 @@ Se ponderan en una **matriz de decisión** como la de la unidad 1, y las cifras 
   answer: 1
   explain: "Acierta el 100 % en milisegundos y sin coste."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-plataformas/ud03-juego/): quiz, parejas y caza de errores.

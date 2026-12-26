@@ -217,3 +217,6 @@ Para decidir con datos hay que **definir bien el indicador** (¿«vacía» es 0 
   answer: 1
   explain: "Decidir y medir el efecto."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud07-convergencia/ud07-juego/): quiz, parejas y caza de errores.
