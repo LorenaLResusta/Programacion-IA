@@ -218,6 +218,9 @@ La solución es sencilla: **entrecomilla** los valores que deban ser texto y **v
 
 **Markdown** marca documentos con una sintaxis mínima: `#` para títulos, `**negrita**`, listas con guiones, tablas con barras y bloques de código entre tres acentos graves. Lo usan los README, las wikis, los cuadernos Jupyter y estos mismos apuntes. Muchos ficheros Markdown empiezan con una cabecera YAML (**front matter**) entre dos líneas `---`, que añade datos estructurados a un documento libre.
 
+> [!TIP]
+> **Pon comillas ante la duda.** En YAML, `no`, `3.10` y `08:30` pueden acabar siendo otra cosa. Entre comillas, son texto.
+
 {{< practicas "2.6" >}}
 
 ## 7. Formatos del trabajo con IA
@@ -324,3 +327,6 @@ La regla general: **parsear con lectores seguros, validar con un esquema, limita
   answer: 1
   explain: "Rechaza entidades y evita la expansión y el XXE."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-marcado/ud02-juego/): quiz, parejas y caza de errores.

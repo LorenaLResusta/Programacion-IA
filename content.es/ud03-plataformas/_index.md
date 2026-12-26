@@ -13,5 +13,6 @@ No siempre hay que entrenar un modelo: muchas tareas de IA se resuelven llamando
 |---|---|
 | [Teoría](/ud03-plataformas/ud03-teoria/) | Tipos de plataformas (bibliotecas, servicios gestionados, modelos fundacionales, asistentes), AWS, Azure, Google Cloud, IBM Watson, asistentes de voz (Alexa, Google Assistant, Bixby, Cortana), modelos abiertos y locales, APIs REST y SDK, claves y secretos, criterios de evaluación (10 h) |
 | [Prácticas](/ud03-plataformas/ud03-practicas/) | Mapa de plataformas, consumir una API de IA, un modelo de lenguaje local, un asistente de voz por intenciones, evaluar plataformas y tarea del proyecto (15 h) |
+| [Juego](/ud03-plataformas/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 25 horas (10 h de teoría y 15 h de prácticas).

@@ -1,0 +1,52 @@
+quiz:
+- q: "¿Qué diferencia un lenguaje compilado de uno interpretado?"
+  o: ["El compilado se traduce antes de ejecutarse", "El interpretado no tiene errores", "Son iguales", "El compilado es más nuevo"]
+  e: "Python compila a un código intermedio y lo interpreta."
+  ref: "2-características-de-los-lenguajes-y-tipo-de-aplicación"
+- q: "¿Qué librerías hacen rápido a Python en cálculo?"
+  o: ["Las escritas en C, como NumPy", "Las de colores", "Ninguna", "Las de texto"]
+  e: "Tu código manda y C trabaja."
+  ref: "4-python"
+- q: "¿En qué destaca R?"
+  o: ["Estadística y gráficos", "Videojuegos", "Páginas web", "Drivers"]
+  e: "`ggplot2` es un clásico."
+  ref: "5-r"
+- q: "Un banco tiene todo su sistema en Java. ¿Cómo añades un modelo hecho en Python?"
+  o: ["Como servicio aparte o exportado a ONNX", "Reescribiendo el banco", "No se puede", "Copiando el cuaderno"]
+  e: "Cada lenguaje hace lo que mejor sabe."
+  ref: "6-java"
+- q: "¿Qué es el bucle de eventos de Node.js?"
+  o: ["Atiende muchas esperas con un solo hilo", "Un error", "Un `for`", "Una alarma"]
+  e: "Ideal para muchas peticiones, malo para cálculo largo."
+  ref: "7-javascript-y-nodejs"
+- q: "¿Qué pesa más al elegir lenguaje para un equipo?"
+  o: ["Lo que sabe el equipo y las bibliotecas que hay", "La moda", "El logotipo", "El año"]
+  e: "El mejor lenguaje es inútil si nadie lo conoce."
+  ref: "8-elegir-el-lenguaje"
+- q: "¿Qué etapa viene justo después de escribir el código?"
+  o: ["Probarlo", "Venderlo", "Archivarlo", "Traducirlo"]
+  e: "Y arreglar lo que falle."
+  ref: "1-el-programa-informático-y-sus-etapas"
+parejas:
+- ["Python", "El más usado en IA"]
+- ["R", "Estadística"]
+- ["Java", "Grandes sistemas de empresa"]
+- ["JavaScript", "Navegador y Node.js"]
+- ["SQL", "Consultar datos"]
+- ["Tipado estático", "Los tipos se comprueban antes"]
+caza:
+  titulo: "Función en Python con tres errores"
+  lineas:
+  - ["import numpy as np"]
+  - [""]
+  - ["def media_horas(viajes):"]
+  - ["    total = 0"]
+  - ["    for v in viajes:"]
+  - ["        total =+ v[\"minutos\"]", "=+ asigna y no suma. Es total += ..."]
+  - ["    return total / 60", "Eso es el total en horas. Para la media falta dividir entre len(viajes)."]
+  - [""]
+  - ["viajes = [{\"minutos\": 30}, {\"minutos\": 90}]"]
+  - ["print(media_horas(viajes))   # debería dar 1.0"]
+  - [""]
+  - ["m = np.array([30, 90, \"60\"])", "Con un texto, NumPy convierte todo a texto y no se podrá calcular."]
+  - ["print(m.mean() / 60)"]

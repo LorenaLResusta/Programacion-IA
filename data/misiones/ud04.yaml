@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Qué es un nodo?"
+  o: ["Una caja que hace un paso", "Un ordenador", "Una fila", "Un error"]
+  e: "Se unen con flechas que llevan los datos."
+  ref: "2-nodos-y-flujos"
+- q: "¿Qué ventaja tiene el modelado visual?"
+  o: ["Se ve el proceso completo y se explica fácil", "No hace falta entender los datos", "Siempre acierta", "No usa memoria"]
+  e: "Muy bueno para trabajar con gente que no programa."
+  ref: "1-qué-es-un-entorno-de-modelado"
+- q: "¿Qué nodo une viajes con estaciones?"
+  o: ["Joiner", "Row Filter", "Scorer", "Partitioning"]
+  e: "Row Filter elige filas y Scorer evalúa."
+  ref: "3-recolección-y-manipulación-de-datos"
+- q: "¿Qué nodo muestra la matriz de confusión?"
+  o: ["Scorer", "CSV Reader", "GroupBy", "Joiner"]
+  e: "Compara lo real con lo predicho."
+  ref: "5-evaluación-de-resultados"
+- q: "El flujo da error tras cambiar el fichero de entrada. ¿Qué miras?"
+  o: ["Los nombres y tipos de las columnas", "El color de los nodos", "La hora", "El monitor"]
+  e: "Un nodo espera lo que había antes."
+  ref: "3-recolección-y-manipulación-de-datos"
+- q: "¿Qué algoritmo es más fácil de explicar?"
+  o: ["Un árbol de decisión pequeño", "Una red profunda", "Un bosque de 500 árboles", "Un conjunto de redes"]
+  e: "Se lee como preguntas y respuestas."
+  ref: "4-algoritmos-y-modelos-predefinidos"
+- q: "¿Qué haces antes de fiarte del modelo ganador del AutoML?"
+  o: ["Comprobar datos, fugas y una prueba con datos nuevos", "Nada", "Publicarlo", "Cambiar el nombre"]
+  e: "AutoML no conoce tu problema."
+  ref: "7-automl"
+parejas:
+- ["Learner", "Entrena"]
+- ["Predictor", "Aplica el modelo"]
+- ["Partitioning", "Divide los datos"]
+- ["Metanodo", "Agrupa varios nodos"]
+- ["Orange", "Modelado visual libre en Python"]
+- ["Semáforo verde", "Nodo ejecutado"]
+caza:
+  titulo: "Flujo de KNIME con tres errores"
+  lineas:
+  - ["[CSV Reader]      viajes.csv"]
+  - ["[Missing Value]   quita filas sin estación"]
+  - ["[GroupBy]         viajes por estación y hora"]
+  - ["[Normalizer]      ajustado con todos los datos", "Va después de partir y se ajusta solo con entrenamiento."]
+  - ["[Partitioning]    80 % / 20 %, por orden de fecha"]
+  - ["[RF Learner]      recibe el 80 %"]
+  - ["[RF Predictor]    recibe el modelo y también el 80 %", "Debe recibir el 20 % que no ha visto."]
+  - ["[Numeric Scorer]  MAE y R2"]
+  - ["[Row ID]          usado como entrada del modelo", "Es un número de orden, no información. Se quita de las entradas."]
+  - ["[Model Writer]    guarda el modelo"]

@@ -1,0 +1,51 @@
+quiz:
+- q: "¿Qué es un SDK?"
+  o: ["Bibliotecas que facilitan usar un servicio desde tu lenguaje", "Un servidor", "Un disco", "Un tipo de clave"]
+  e: "Por debajo hace llamadas a la API."
+  ref: "5-apis-rest-y-sdk"
+- q: "¿Qué verbo HTTP usas para enviar un texto a analizar?"
+  o: ["POST", "DELETE", "HEAD", "OPTIONS"]
+  e: "Los datos van en el cuerpo de la petición."
+  ref: "5-apis-rest-y-sdk"
+- q: "Subes una clave a GitHub por error. ¿Qué haces primero?"
+  o: ["Revocarla y crear otra", "Borrar el commit", "Hacer privado el repositorio", "Nada"]
+  e: "Hay robots que las encuentran en segundos."
+  ref: "6-claves-y-secretos"
+- q: "¿Qué miras antes de enviar textos de clientes a una API?"
+  o: ["Dónde se procesan, si se guardan y el contrato", "El color", "El idioma de la web", "Nada"]
+  e: "Y quita los datos personales que sobren."
+  ref: "7-datos-privacidad-y-responsabilidad"
+- q: "¿Qué es una intención en un asistente de voz?"
+  o: ["Lo que la persona quiere hacer", "Su tono", "El altavoz", "Su nombre"]
+  e: "Las frases de ejemplo ayudan a reconocerla."
+  ref: "3-asistentes-de-voz"
+- q: "¿Qué indica «7B» en el nombre de un modelo abierto?"
+  o: ["Unos 7.000 millones de parámetros", "7 bits", "7 idiomas", "Versión 7"]
+  e: "Da una idea de la memoria que necesita."
+  ref: "4-modelos-abiertos-y-modelos-locales"
+- q: "¿Qué evitas al envolver la API en una función tuya?"
+  o: ["Cambiar todo el programa si cambias de proveedor", "Pagar", "Los errores", "Internet"]
+  e: "Solo cambias esa función."
+  ref: "8-criterios-para-elegir-una-plataforma"
+parejas:
+- ["401", "Falta identificarse o la clave es mala"]
+- ["429", "Demasiadas peticiones"]
+- ["500", "Fallo del servidor"]
+- ["Token", "Trozo de texto que se cobra"]
+- ["Ollama", "Ejecuta modelos en local"]
+- ["Cuantizar", "Reducir el tamaño de un modelo"]
+caza:
+  titulo: "Llamada a una API con tres errores"
+  lineas:
+  - ["import requests, time"]
+  - ["CLAVE = \"sk-abc123\"", "La clave no va en el código. Se lee con os.environ[\"API_CLAVE\"]."]
+  - [""]
+  - ["def idioma(texto):"]
+  - ["    r = requests.post(\"https://api.example/v1/idioma\","]
+  - ["                      headers={\"Authorization\": f\"Bearer {CLAVE}\"},"]
+  - ["                      json={\"texto\": texto})", "Falta timeout: si el servicio no responde, el programa se queda colgado."]
+  - ["    if r.status_code == 429:"]
+  - ["        time.sleep(5)"]
+  - ["        return idioma(texto)  # sin límite", "Puede repetirse para siempre. Se limita a unos pocos intentos con espera creciente."]
+  - ["    r.raise_for_status()"]
+  - ["    return r.json()[\"idioma\"]"]

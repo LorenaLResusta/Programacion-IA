@@ -147,6 +147,9 @@ pasos:
     cambiar: {m: "Bici bloqueada · equipo = taller"}
 {{< /animacion >}}
 
+> [!TIP]
+> **Dibuja el proceso con quien lo hace cada día.** Siempre aparece un paso que no estaba en ningún documento.
+
 {{< practicas "8.5" >}}
 
 ## 6. Robots de software (RPA)
@@ -247,3 +250,6 @@ Riesgos comunes: **automatizar un proceso malo** (lo hace más rápido, pero sig
   answer: 1
   explain: "(2500 − 1500) / 1500 = 0,67."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud08-automatizacion/ud08-juego/): quiz, parejas y caza de errores.

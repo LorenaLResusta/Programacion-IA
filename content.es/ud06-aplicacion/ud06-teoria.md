@@ -250,6 +250,9 @@ Bien usados, ahorran tiempo en código repetitivo, en pruebas y en aprender una 
 
 La regla es la misma que con el código de un compañero: **eres responsable de todo lo que entregas**, lo hayas escrito tú o no.
 
+> [!TIP]
+> **Pide al asistente que te lo explique.** Si no puedes contarle a otra persona qué hace cada línea, todavía no es tu código.
+
 {{< practicas "6.8" >}}
 
 ## Autoevaluación
@@ -280,3 +283,6 @@ La regla es la misma que con el código de un compañero: **eres responsable de 
   answer: 1
   explain: "Hay que añadir información de festivos o reentrenar."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-aplicacion/ud06-juego/): quiz, parejas y caza de errores.

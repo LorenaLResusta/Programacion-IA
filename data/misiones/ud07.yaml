@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué une un sistema convergente?"
+  o: ["Sensores, nube, IA y procesos en un solo flujo", "Dos pantallas", "Dos teclados", "Nada"]
+  e: "El sensor avisa, el modelo decide y el taller recibe la orden."
+  ref: "6-gemelos-digitales-y-sistemas-convergentes"
+- q: "¿Qué ventaja tiene unificar servicios?"
+  o: ["Los datos se introducen una vez y todos ven lo mismo", "Se gasta más", "Hay más contraseñas", "Se trabaja más"]
+  e: "Menos errores al copiar."
+  ref: "2-ventajas-de-unificar-procesos-y-servicios"
+- q: "¿Cuándo es útil una cadena de bloques?"
+  o: ["Cuando varias partes que no se fían comparten un registro", "Para cualquier base de datos", "Para ir más rápido", "Para guardar vídeos"]
+  e: "Si hay una autoridad de confianza, basta una base normal."
+  ref: "5-cadenas-de-bloques"
+- q: "¿Qué es un gemelo digital?"
+  o: ["Una copia virtual conectada al objeto real", "Una copia de seguridad", "Un avatar", "Una foto"]
+  e: "Permite probar cambios sin tocar la realidad."
+  ref: "6-gemelos-digitales-y-sistemas-convergentes"
+- q: "¿Qué es lo primero al instalar un sensor?"
+  o: ["Cambiar la clave de fábrica y aislarlo en su red", "Pegarlo", "Ponerle nombre", "Nada"]
+  e: "Miles de cámaras han sido atacadas por no hacerlo."
+  ref: "7-seguridad-en-la-convergencia"
+- q: "¿Qué sensor gasta menos batería?"
+  o: ["El que despierta, envía y se duerme", "El que envía sin parar", "El más grande", "El que tiene pantalla"]
+  e: "Enviar por radio es lo que más gasta."
+  ref: "3-el-internet-de-las-cosas"
+- q: "«Los datos dicen que quitemos esa estación». ¿Qué falta?"
+  o: ["Preguntar por qué se usa poco y a quién afecta", "Nada", "Más datos iguales", "Un gráfico mejor"]
+  e: "Los datos informan. Deciden las personas."
+  ref: "8-decisiones-basadas-en-datos"
+parejas:
+- ["Broker", "Reparte los mensajes"]
+- ["Actuador", "Hace algo en el mundo real"]
+- ["Hash", "Huella de cada bloque"]
+- ["Contrato inteligente", "Código que se ejecuta en la cadena"]
+- ["LoRaWAN", "Mucho alcance y pocos datos"]
+- ["TLS", "Cifra la comunicación"]
+caza:
+  titulo: "Instalación de sensores con tres errores"
+  lineas:
+  - ["1. Un sensor de ocupación por estación, cada minuto"]
+  - ["2. Mensajes por MQTT sin cifrar, porque son solo bicis", "Cualquiera podría leerlos o enviar datos falsos. Se usa TLS."]
+  - ["3. El mismo usuario y clave en los 120 sensores", "Si roban uno, caen todos. Cada sensor tiene su credencial."]
+  - ["4. Cada sensor publica solo en su propio tema"]
+  - ["5. Pasarela que guarda los datos si se corta la red"]
+  - ["6. Panel con el estado de cada sensor"]
+  - ["7. Actualizaciones: ninguna, los sensores no se tocan", "Tendrán fallos de seguridad. Hace falta un plan para actualizarlos a distancia."]
+  - ["8. Alarma si un sensor calla más de diez minutos"]

@@ -1,0 +1,50 @@
+quiz:
+- q: "¿Qué hace `compile` en Keras?"
+  o: ["Fija pérdida, optimizador y métricas", "Traduce a C", "Entrena", "Guarda"]
+  e: "Después viene `fit`."
+  ref: "3-compilar-entrenar-y-evaluar"
+- q: "¿Cuándo no basta el modelo secuencial?"
+  o: ["Con varias entradas o ramas", "Con imágenes", "Con más de dos capas", "Nunca"]
+  e: "El modelo funcional permite unir caminos."
+  ref: "5-el-modelo-funcional-y-la-red-de-la-demanda"
+- q: "¿Qué hace `Embedding`?"
+  o: ["Convierte una categoría en un vector que se aprende", "Une imágenes", "Baja la pérdida", "Guarda"]
+  e: "Las horas parecidas acaban cerca."
+  ref: "4-capas-predefinidas"
+- q: "¿Qué activación usas para salida de sí o no?"
+  o: ["Sigmoide", "ReLU", "Ninguna", "Softmax de 10"]
+  e: "Da un valor entre 0 y 1."
+  ref: "4-capas-predefinidas"
+- q: "¿Qué ves en TensorBoard?"
+  o: ["Cómo cambian la pérdida y las métricas", "El tiempo", "Los correos", "El código"]
+  e: "Si la validación sube, hay sobreajuste."
+  ref: "6-retrollamadas-y-tensorboard"
+- q: "En el ajuste fino, ¿qué tasa de aprendizaje usas?"
+  o: ["Muy pequeña, para no estropear lo aprendido", "Enorme", "Cero", "La misma"]
+  e: "Los pesos ya eran buenos."
+  ref: "7-modelos-preentrenados-y-ajuste-fino"
+- q: "¿Qué comprobación haces tras exportar?"
+  o: ["Que el modelo exportado da lo mismo con los mismos datos", "El tamaño", "La fecha", "Nada"]
+  e: "Una diferencia mínima por redondeo es normal."
+  ref: "8-guardar-y-exportar-modelos"
+parejas:
+- ["`Dense`", "Capa totalmente conectada"]
+- ["`Conv2D`", "Capa para imágenes"]
+- ["`Dropout`", "Apaga neuronas al azar"]
+- ["`batch_size`", "Ejemplos por paso"]
+- ["`epochs`", "Vueltas a los datos"]
+- ["Adam", "Optimizador habitual"]
+caza:
+  titulo: "Red en Keras con tres errores"
+  lineas:
+  - ["modelo = keras.Sequential(["]
+  - ["    keras.layers.Input((8, 8, 1)),"]
+  - ["    keras.layers.Conv2D(16, 3, activation=\"relu\"),"]
+  - ["    keras.layers.Dense(64, activation=\"relu\"),", "Falta Flatten antes: Dense espera un vector por ejemplo."]
+  - ["    keras.layers.Dense(10, activation=\"sigmoid\"),", "Son 10 clases excluyentes: softmax."]
+  - ["])"]
+  - ["modelo.compile(optimizer=\"adam\","]
+  - ["               loss=\"sparse_categorical_crossentropy\","]
+  - ["               metrics=[\"accuracy\"])"]
+  - ["modelo.fit(X_tr, y_tr, epochs=20, validation_data=(X_te, y_te))", "Usa el test como validación. Se aparta una parte del entrenamiento."]
+  - ["print(modelo.evaluate(X_te, y_te))"]
