@@ -142,6 +142,8 @@ Con una cadena mínima en Python para el registro de reparaciones de las bicis, 
 
 Los **contratos inteligentes** son programas guardados en la cadena que se ejecutan solos cuando se cumplen unas condiciones (Ethereum). Para BiciTuria, una cadena de bloques **privada** compartida con los talleres podría registrar las reparaciones de cada bici de forma que nadie pudiera borrarlas, útil en caso de accidente o de reclamación. Pero conviene preguntarse siempre si hace falta: si todos los participantes confían en una misma entidad, una base de datos con registro de auditoría es más sencilla, más rápida y más barata.
 
+{{< ilustra id="ud07-cadena" alt="Tres bloques encadenados. Cada bloque guarda la huella del anterior. Si alguien cambia el bloque 2, su huella deja de coincidir con la que guarda el 3 y se nota." pie="Cambiar un bloque rompe la huella que guarda el siguiente." >}}
+
 {{< practicas "7.5" >}}
 
 ## 6. Gemelos digitales y sistemas convergentes
@@ -149,6 +151,8 @@ Los **contratos inteligentes** son programas guardados en la cadena que se ejecu
 Un **{{< g "gemelo_digital" "gemelo digital" >}}** es una réplica virtual de un sistema físico que se mantiene sincronizada con él mediante los datos de los sensores. El gemelo de la red de BiciTuria tendría el estado de cada estación y cada bici en tiempo real, y permitiría **simular** decisiones antes de tomarlas: ¿qué pasa si se cierra la estación de la Universidad por obras?, ¿cuántas furgonetas hacen falta en Fallas?
 
 El gemelo digital es el ejemplo más completo de convergencia: necesita **IoT** (datos de los sensores), **nube** (almacenamiento y cálculo), **IA** (predicción y optimización) y, a veces, **cadena de bloques** (trazabilidad). Se usa en fábricas, redes eléctricas, ciudades inteligentes y hospitales.
+
+{{< ilustra id="ud07-gemelo" alt="Un gemelo digital: la estación real manda datos de sus sensores a una copia en el ordenador. En la copia se prueban cambios sin riesgo y los que funcionan se aplican a la real." pie="Se prueba en la copia y se aplica en la real." >}}
 
 {{< practicas "7.6" >}}
 

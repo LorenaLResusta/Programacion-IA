@@ -200,6 +200,8 @@ Un agente de atención al cliente de BiciTuria podría recibir «me han cobrado 
 
 Sus riesgos son nuevos: puede **equivocarse con seguridad** y actuar sobre esa equivocación, puede ser manipulado con instrucciones escondidas en los datos que lee (**inyección de instrucciones**) y es difícil de auditar. Por eso se le dan los **permisos mínimos**, las acciones irreversibles (devolver dinero, borrar) requieren **aprobación humana**, se registra todo lo que hace y se empieza por tareas de bajo riesgo.
 
+{{< ilustra id="ud08-agente" alt="El ciclo de un agente de IA: piensa el siguiente paso, usa una herramienta, mira el resultado y repite hasta terminar. Para las acciones delicadas pide permiso a una persona." pie="Pensar, usar, mirar y repetir; lo delicado, con permiso." >}}
+
 ## 9. Retorno de la inversión, conveniencia y riesgos
 
 El **retorno de la inversión** (ROI) compara lo que se gana con lo que cuesta:

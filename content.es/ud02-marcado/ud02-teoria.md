@@ -73,6 +73,8 @@ for fila in pagina.select("#estado tbody tr"):
 
 Extraer datos de páginas ajenas (**web scraping**) tiene límites: respeta las condiciones de uso y el fichero `robots.txt` del sitio, no lo satures de peticiones y, si existe una API, úsala. Una página puede cambiar su diseño mañana; una API documentada, no.
 
+{{< ilustra id="ud02-semantico" alt="Página dividida en zonas con nombre: header arriba, nav para el menú, main con el contenido y dentro article, aside al lado y footer abajo." pie="Cada etiqueta dice para qué sirve su zona, no cómo se ve." >}}
+
 {{< practicas "2.2" >}}
 
 ## 3. XML: elementos, atributos y espacios de nombres
@@ -281,6 +283,8 @@ pasos:
     viaje: [{de: v, a: ok, t: "✓", c: 2}, {de: v, a: ko, t: "✗", c: 3}]
     cambiar: {m: "Nada entra en el modelo sin validar"}
 {{< /animacion >}}
+
+{{< ilustra id="ud02-jsonl" alt="Un fichero JSON con una lista hay que leerlo entero para entenderlo. En JSON Lines cada línea es un objeto completo: se puede leer de una en una y añadir al final." pie="En JSON Lines cada línea vale por sí sola." >}}
 
 ## 8. Seguridad al leer formatos
 

@@ -65,6 +65,8 @@ modelo.summary()
 
 `summary()` muestra cada **{{< g "capa" "capa" >}}**, la forma de su salida y su número de parámetros: la capa densa de 128 neuronas tiene 784 × 128 pesos + 128 sesgos = 100 480 parámetros, y el modelo entero, 101 770. La primera dimensión de las formas aparece como `None`: es el tamaño del **lote**, que puede variar.
 
+{{< ilustra id="ud05-secuencial" alt="Red secuencial: seis datos de entrada, una capa de 4 neuronas, otra de 3 y una salida. Todas las neuronas de una capa se unen con todas las de la siguiente." pie="Capas una detrás de otra: Dense es «todas con todas»." >}}
+
 {{< practicas "5.2" >}}
 
 ## 3. Compilar, entrenar y evaluar
@@ -86,6 +88,8 @@ print(modelo.evaluate(xte, yte))        # [pérdida, exactitud]
 `fit` recorre los datos de entrenamiento varias veces (**épocas**), en **lotes** de 32 ejemplos, y reserva un 10 % para **validar** al final de cada época. Devuelve la historia de pérdidas y métricas, que conviene dibujar. Esta red alcanza un **97,4 %** de exactitud en los 10 000 dígitos de evaluación tras cinco épocas.
 
 Los datos importan tanto como la red: con los píxeles **sin normalizar** (de 0 a 255) y descenso de gradiente con tasa 0,1, la misma red se queda en un 11 % de exactitud, lo mismo que contestar al azar. Los gradientes se disparan y la red no aprende.
+
+{{< ilustra id="ud05-epocas" alt="Error según las épocas. El de entrenamiento baja siempre. El de validación baja y a partir de un punto vuelve a subir: ahí empieza el sobreajuste y ahí conviene parar." pie="Donde la línea naranja empieza a subir, la red ya está memorizando." >}}
 
 > [!TIP]
 > **Mira las dos curvas.** Si la de entrenamiento baja y la de validación sube, la red está memorizando. Para ahí.
@@ -243,6 +247,8 @@ modelo = keras.Model(entrada, salida)
 Con un conjunto de 3670 fotos de flores de 5 clases, la base congelada (2,26 millones de parámetros) deja solo **6405 parámetros entrenables**. En tres épocas, menos de un minuto en una CPU, se llega a un **87,9 %** de exactitud en validación. Después, el **ajuste fino** descongela las últimas 20 capas de la base y entrena con una tasa de aprendizaje muy baja (10⁻⁵) para no destruir lo aprendido: dos épocas más suben al **90,3 %**.
 
 Para BiciTuria, la misma técnica serviría para clasificar las fotos que los usuarios adjuntan a las incidencias (rueda pinchada, sillín roto) con unos cientos de fotos etiquetadas. Además de `keras.applications`, hay miles de modelos preentrenados en **Kaggle Models** y **Hugging Face**, cada uno con su licencia.
+
+{{< ilustra id="ud05-ajuste-fino" alt="Ajuste fino. Las primeras capas de la red ya entrenada se congelan, porque reconocen bordes y formas que sirven para todo. Solo se cambia y se entrena la última parte con las fotos propias." pie="Se aprovecha lo aprendido y solo se entrena el final." >}}
 
 {{< practicas "5.7" >}}
 

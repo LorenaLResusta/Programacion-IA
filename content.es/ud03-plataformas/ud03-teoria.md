@@ -184,6 +184,8 @@ Una clave de API es como la tarjeta de crédito del proyecto: quien la tiene gas
 > [!WARNING]
 > **Error típico:** borrar la clave en el siguiente commit y quedarse tranquilo. Sigue en el historial. Revócala y crea otra.
 
+{{< ilustra id="ud03-clave" alt="La clave de la API no va en la página ni en el repositorio, donde cualquiera la ve. Se guarda en el servidor, en una variable de entorno: el navegador habla con tu servidor y él, con la clave, llama a la plataforma." pie="La clave se queda en el servidor; el navegador nunca la ve." >}}
+
 {{< practicas "3.6" >}}
 
 ## 7. Datos, privacidad y responsabilidad
