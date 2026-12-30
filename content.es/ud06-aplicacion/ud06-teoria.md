@@ -170,6 +170,8 @@ En una aplicación de IA hay tres tipos de pruebas:
 
 Las nueve pruebas del servicio tardan medio segundo. Se ejecutan en cada cambio con un flujo de **integración continua** (GitHub Actions), y si alguna falla, el cambio no se despliega.
 
+{{< ilustra id="ud06-piramide" alt="Pirámide de pruebas. Abajo, muchas pruebas unitarias, rápidas. En medio, algunas de integración. Arriba, pocas de extremo a extremo, lentas." pie="Muchas pequeñas y rápidas abajo; pocas y lentas arriba." >}}
+
 {{< practicas "6.4" >}}
 
 ## 5. El contenedor
@@ -230,6 +232,8 @@ Simulando el uso del servicio durante noviembre y diciembre (1464 previsiones, u
 | Total | 3,27 | |
 
 El error en uso (3,27) es mayor que el de validación (2,95), algo normal porque el modelo se entrenó con datos hasta septiembre. La semana de **Navidad** supera el umbral de alerta (un 25 % más que el error de validación): los festivos se comportan de otra manera y el modelo no los conoce. Es la **deriva** que se estudió en Sistemas de aprendizaje automático, detectada ahora en una aplicación real. La respuesta puede ser añadir una variable de festivo, reentrenar con más meses o avisar al equipo de reparto de que esos días la previsión es menos fiable.
+
+{{< ilustra id="ud06-deriva" alt="El error del modelo en uso. Los primeros meses se mantiene; al abrir una línea de tranvía nueva los datos cambian y el error sube hasta pasar el límite. Al reentrenar con datos nuevos vuelve a bajar." pie="El modelo no cambia, pero el mundo sí: hay que vigilarlo y reentrenar." >}}
 
 {{< practicas "6.7" >}}
 

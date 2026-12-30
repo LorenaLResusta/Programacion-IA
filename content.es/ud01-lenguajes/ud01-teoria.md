@@ -54,6 +54,8 @@ Un programa no se escribe de golpe. Pasa por unas **etapas**:
 
 Para ejecutarse, el código se traduce a instrucciones de la máquina. En los lenguajes **{{< g "compilado" "compilados" >}}** (C, Rust, Go) se traduce antes, una vez; en los **interpretados** (Python, R) se ejecuta línea a línea; y muchos, como Java o JavaScript, combinan las dos cosas: se compilan a un código intermedio que una máquina virtual optimiza mientras se ejecuta (compilación **JIT**).
 
+{{< ilustra id="ud01-compilar" alt="Lenguaje compilado: el código se traduce entero una vez y queda un programa que se ejecuta. Lenguaje interpretado: el intérprete lee y ejecuta el código línea a línea cada vez." pie="Traducir todo antes, o ir traduciendo sobre la marcha." >}}
+
 {{< practicas "1.1" >}}
 
 ## 2. Características de los lenguajes y tipo de aplicación

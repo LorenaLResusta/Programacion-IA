@@ -61,6 +61,8 @@ Los nodos se agrupan por familias:
 
 Los nodos que se repiten se agrupan en **metanodos** o **componentes**, que se reutilizan como un nodo más.
 
+{{< ilustra id="ud04-nodos" alt="Un flujo visual: cada caja es un paso y los cables llevan la tabla de una a otra. Leer CSV, filtrar, partir en dos, entrenar y evaluar." pie="Cada caja hace una cosa y el cable lleva los datos." >}}
+
 {{< practicas "4.2" >}}
 
 ## 3. Recolección y manipulación de datos
